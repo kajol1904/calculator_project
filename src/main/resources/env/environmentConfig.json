@@ -1,0 +1,27 @@
+{
+
+  "defaultEnv" : "QA",
+
+  "environment" : {
+    "QA" : {
+      "browserName" : "chrome",
+      "baseUrl" : "https://www.theonlinecalculator.com/",
+      "username" : "",
+      "password" : ""
+    },
+
+    "Stage" : {
+      "browserName" : "chrome",
+      "baseUrl" : "https://www.theonlinecalculator.com/",
+      "username" : "",
+      "password" : ""
+    },
+
+    "Prod" : {
+      "browserName" : "chrome",
+      "baseUrl" : "https://www.theonlinecalculator.com/",
+      "username" : "",
+      "password" : ""
+    }
+  }
+}
