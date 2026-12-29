@@ -48,6 +48,10 @@ public class CalculatorPage {
     @FindBy(xpath = "//input[@id='display']")
     private WebElement result;
 
+
+
+
+
     // Public Constructor - Initialize the Variable
     public CalculatorPage(WebDriver driver) {
         this.softAssert = new SoftAssert();
@@ -67,6 +71,9 @@ public class CalculatorPage {
         }
     }
 
+
+
+
     public String getDisplayValue() {
         try {
             return displayBox.getAttribute("value");
@@ -75,6 +82,8 @@ public class CalculatorPage {
             return "";
         }
     }
+
+
 
     // Clicks any single digit (0-9) or decimal (.) dynamically
     public void clickDigit(WebDriver driver, String digit) {
@@ -85,6 +94,8 @@ public class CalculatorPage {
             e.printStackTrace();
         }
     }
+
+
 
     // Enters a multi-digit or decimal number automatically (e.g., "20", "2.5", "123")
     public void enterNumber(WebDriver driver, String number) {
