@@ -81,6 +81,8 @@ public class CalculatorPage {
         }
     }
 
+
+
     // Clicks any single digit (0-9) or decimal (.) dynamically
     public void clickDigit(WebDriver driver, String digit) {
         try {
@@ -90,6 +92,8 @@ public class CalculatorPage {
             e.printStackTrace();
         }
     }
+
+
 
     // Enters a multi-digit or decimal number automatically (e.g., "20", "2.5", "123")
     public void enterNumber(WebDriver driver, String number) {
