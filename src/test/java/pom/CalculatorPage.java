@@ -46,6 +46,10 @@ public class CalculatorPage {
     @FindBy(xpath = "//input[@id='display']")
     private WebElement result;
 
+
+
+
+
     // Public Constructor - Initialize the Variable
     public CalculatorPage(WebDriver driver) {
         this.softAssert = new SoftAssert();
@@ -64,6 +68,9 @@ public class CalculatorPage {
             e.printStackTrace();
         }
     }
+
+
+
 
     public String getDisplayValue() {
         try {
