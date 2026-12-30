@@ -14,6 +14,8 @@ import java.time.Duration;
 
 public class CalculatorPage {
 
+    //kajol
+
     private WebDriver driver;
     private SoftAssert softAssert;
     private WebDriverWait wait;
