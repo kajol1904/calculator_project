@@ -24,6 +24,8 @@ public class CalculatorPage {
     @FindBy(xpath = "//input[@id='display']")
     private WebElement displayBox;
 
+
+
     @FindBy(xpath = "//input[@name='add']")
     private WebElement addButton;
 
